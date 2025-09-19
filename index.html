@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>同城老板IP打造 - 让您成为城市新名片</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://placehold.co/1920x1080/334155/e2e8f0?text=Karizmatik+I%CC%87s%CC%A7letme+Sahibi');
+            background-size: cover;
+            background-position: center;
+        }
+        .swoosh-divider {
+            position: relative;
+            background: #f8fafc; /* bg-slate-50 */
+            color: #0f172a; /* text-slate-900 */
+        }
+        .swoosh-divider::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: -1px;
+            width: 100%;
+            height: 50px;
+            background: #ffffff;
+            clip-path: polygon(0 100%, 100% 0, 100% 100%);
+            transform: translateY(-100%);
+        }
+         .swoosh-divider-bottom {
+            position: relative;
+            background: #ffffff;
+        }
+        .swoosh-divider-bottom::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -1px;
+            width: 100%;
+            height: 50px;
+            background: #f8fafc; /* bg-slate-50 */
+            clip-path: polygon(0 0, 100% 100%, 0 100%);
+            transform: translateY(100%);
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23);
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md fixed w-full z-20 top-0">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-slate-800">
+                <a href="#">IP<span class="text-sky-500">打造</span></a>
+            </div>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#services" class="text-slate-600 hover:text-sky-500 transition">核心服务</a>
+                <a href="#process" class="text-slate-600 hover:text-sky-500 transition">执行流程</a>
+                <a href="#clients" class="text-slate-600 hover:text-sky-500 transition">服务客户</a>
+                <a href="#why-us" class="text-slate-600 hover:text-sky-500 transition">为何选我</a>
+                <a href="#contact" class="bg-sky-500 text-white px-4 py-2 rounded-full hover:bg-sky-600 transition cta-button">免费咨询</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-slate-800 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4">
+            <a href="#services" class="block text-slate-600 hover:text-sky-500 py-2">核心服务</a>
+            <a href="#process" class="block text-slate-600 hover:text-sky-500 py-2">执行流程</a>
+            <a href="#clients" class="block text-slate-600 hover:text-sky-500 py-2">服务客户</a>
+            <a href="#why-us" class="block text-slate-600 hover:text-sky-500 py-2">为何选我</a>
+            <a href="#contact" class="block bg-sky-500 text-white text-center mt-2 px-4 py-2 rounded-full hover:bg-sky-600 transition">免费咨询</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg pt-32 pb-20 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">还在为门店流量发愁？</h1>
+            <h2 class="text-2xl md:text-4xl font-semibold mb-8">我们让老板成为<span class="text-sky-400">本地活招牌</span></h2>
+            <p class="max-w-3xl mx-auto text-lg text-slate-200 mb-12">
+                专注同城老板IP打造，通过抖音短视频和直播，将线上影响力精准转化为线下实体客流，构建您最坚固的商业护城河。
+            </p>
+            <a href="#contact" class="bg-sky-500 text-white font-bold py-4 px-8 rounded-full text-lg hover:bg-sky-600 cta-button">
+                立即咨询，定制您的IP方案
+            </a>
+        </div>
+    </section>
+
+    <!-- Problem/Solution Section -->
+    <section class="py-20 bg-white swoosh-divider-bottom">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">酒香也怕巷子深，个人IP是新的增长引擎</h2>
+                <p class="max-w-2xl mx-auto text-slate-600">在信息爆炸的时代，消费者不再只相信广告，他们更愿意相信“一个有血有肉的人”。</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="text-center p-6 bg-slate-50 rounded-xl shadow-lg">
+                    <div class="flex items-center justify-center h-20 w-20 rounded-full bg-sky-100 text-sky-500 mx-auto mb-6">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">降低获客成本</h3>
+                    <p class="text-slate-600">优质的IP内容能获取大量免费自然流量，让客户主动找上门，告别昂贵的传统广告。</p>
+                </div>
+                <div class="text-center p-6 bg-slate-50 rounded-xl shadow-lg">
+                    <div class="flex items-center justify-center h-20 w-20 rounded-full bg-sky-100 text-sky-500 mx-auto mb-6">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">提升用户忠诚</h3>
+                    <p class="text-slate-600">老板用真实和专业建立信任，粉丝因信赖而消费，将一次性顾客转变为终身追随者。</p>
+                </div>
+                <div class="text-center p-6 bg-slate-50 rounded-xl shadow-lg">
+                    <div class="flex items-center justify-center h-20 w-20 rounded-full bg-sky-100 text-sky-500 mx-auto mb-6">
+                         <svg class="w-10 h-10" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.286zm0 13.036h.008v.008h-.008v-.008z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">构筑竞争壁垒</h3>
+                    <p class="text-slate-600">产品和服务可以被模仿，但老板的个人魅力、故事和专业是独一无二、无法复制的。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 swoosh-divider">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">一站式IP打造与运营服务</h2>
+                <p class="max-w-2xl mx-auto text-slate-600">我们提供从定位到转化的全流程解决方案，让您省心、省力、见实效。</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                    <h3 class="text-xl font-bold mb-3">IP定位与形象塑造</h3>
+                    <p class="text-slate-600">深度访谈，挖掘您的核心能力与价值观，找到最适合您的人设原型，规划能持续引发共鸣的故事主线。</p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                    <h3 class="text-xl font-bold mb-3">短视频内容矩阵</h3>
+                    <p class="text-slate-600">策划专业知识、过程工艺、日常记录、客户见证、本地连接五大类型内容，保证账号内容丰富且垂直。</p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                    <h3 class="text-xl font-bold mb-3">专业拍摄与剪辑</h3>
+                    <p class="text-slate-600">无需专业设备，我们指导您用手机拍出真实感。高效的批量化拍摄与快节奏剪辑，保证内容持续输出。</p>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                    <h3 class="text-xl font-bold mb-3">抖音账号代运营</h3>
+                    <p class="text-slate-600">从账号基础搭建到内容发布、评论互动、粉丝管理，我们负责日常运营，解放您的时间。</p>
+                </div>
+                <!-- Service Card 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                    <h3 class="text-xl font-bold mb-3">高转化直播矩阵</h3>
+                    <p class="text-slate-600">策划人设直播、场景直播和节日爆点直播，提供专业脚本与话术，将直播间打造成强大的转化场。</p>
+                </div>
+                <!-- Service Card 6 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                    <h3 class="text-xl font-bold mb-3">精准同城投流</h3>
+                    <p class="text-slate-600">筛选爆款潜力的优质视频，小预算精准投放周边3-5公里潜在客户，让每一分钱都花在刀刃上。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">我们标准化的SOP执行流程</h2>
+                <p class="max-w-2xl mx-auto text-slate-600">每一步都清晰透明，确保项目高效落地，结果可衡量。</p>
+            </div>
+            <div class="relative">
+                <!-- The connecting line -->
+                <div class="hidden md:block absolute left-1/2 -translate-x-1/2 top-10 bottom-10 w-1 bg-sky-200 rounded-full"></div>
+
+                <!-- Process Steps -->
+                <div class="grid md:grid-cols-2 gap-x-12 gap-y-10">
+                    <!-- Step 1 -->
+                    <div class="flex items-center gap-6">
+                        <div class="bg-sky-500 text-white w-16 h-16 rounded-full flex-shrink-0 flex items-center justify-center text-2xl font-bold">1</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">深度访谈与调研</h3>
+                            <p class="text-slate-600">明确您的人设、卖点和目标人群，为您量身定制IP方向。</p>
+                        </div>
+                    </div>
+                    <div class="hidden md:block"></div>
+                    <!-- Step 2 -->
+                    <div class="hidden md:block"></div>
+                    <div class="flex items-center gap-6 md:text-right md:flex-row-reverse">
+                         <div class="bg-sky-500 text-white w-16 h-16 rounded-full flex-shrink-0 flex items-center justify-center text-2xl font-bold">2</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">账号搭建与定位</h3>
+                            <p class="text-slate-600">完成头像、昵称、简介等基础设置，搭建专业第一印象。</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="flex items-center gap-6">
+                        <div class="bg-sky-500 text-white w-16 h-16 rounded-full flex-shrink-0 flex items-center justify-center text-2xl font-bold">3</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">内容策划与脚本</h3>
+                            <p class="text-slate-600">采用“7步法”等成熟模型，批量化生产高质量脚本。</p>
+                        </div>
+                    </div>
+                    <div class="hidden md:block"></div>
+                    <!-- Step 4 -->
+                    <div class="hidden md:block"></div>
+                    <div class="flex items-center gap-6 md:text-right md:flex-row-reverse">
+                        <div class="bg-sky-500 text-white w-16 h-16 rounded-full flex-shrink-0 flex items-center justify-center text-2xl font-bold">4</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">集中拍摄与制作</h3>
+                            <p class="text-slate-600">每月集中1-2天拍摄，高效完成全月素材，保证稳定更新。</p>
+                        </div>
+                    </div>
+                    <!-- Step 5 -->
+                     <div class="flex items-center gap-6">
+                        <div class="bg-sky-500 text-white w-16 h-16 rounded-full flex-shrink-0 flex items-center justify-center text-2xl font-bold">5</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">发布、投流与优化</h3>
+                            <p class="text-slate-600">在黄金时段发布，并对优质内容进行加热，持续放大效果。</p>
+                        </div>
+                    </div>
+                    <div class="hidden md:block"></div>
+                     <!-- Step 6 -->
+                    <div class="hidden md:block"></div>
+                    <div class="flex items-center gap-6 md:text-right md:flex-row-reverse">
+                        <div class="bg-sky-500 text-white w-16 h-16 rounded-full flex-shrink-0 flex items-center justify-center text-2xl font-bold">6</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">数据复盘与迭代</h3>
+                            <p class="text-slate-600">每周、每月复盘，用数据驱动内容优化，让增长可持续。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Clients Section -->
+    <section id="clients" class="py-20 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">无论您身处哪个行业</h2>
+                <p class="max-w-2xl mx-auto text-slate-600">我们都能为您找到最合适的IP打造路径，成功案例覆盖各行各业。</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-8 text-center">
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <img src="https://placehold.co/100x100/ecfdf5/16a34a?text=餐饮" alt="餐饮门店" class="mx-auto mb-4 rounded-full">
+                    <h3 class="font-bold text-lg">餐饮门店</h3>
+                    <p class="text-sm text-slate-500">火锅、烧烤、小吃</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <img src="https://placehold.co/100x100/ecfeff/0891b2?text=服务" alt="生活服务" class="mx-auto mb-4 rounded-full">
+                    <h3 class="font-bold text-lg">生活服务</h3>
+                    <p class="text-sm text-slate-500">美容、美发、摄影</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <img src="https://placehold.co/100x100/fefce8/eab308?text=教育" alt="教育培训" class="mx-auto mb-4 rounded-full">
+                    <h3 class="font-bold text-lg">教育培训</h3>
+                    <p class="text-sm text-slate-500">托管、兴趣班、职教</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <img src="https://placehold.co/100x100/f0f9ff/2563eb?text=文旅" alt="景区民宿" class="mx-auto mb-4 rounded-full">
+                    <h3 class="font-bold text-lg">景区民宿</h3>
+                    <p class="text-sm text-slate-500">乡村游、民宿、打卡地</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <img src="https://placehold.co/100x100/f3e8ff/8b5cf6?text=工厂" alt="工厂生产" class="mx-auto mb-4 rounded-full">
+                    <h3 class="font-bold text-lg">工厂生产</h3>
+                    <p class="text-sm text-slate-500">源头工厂、实业制造</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <img src="https://placehold.co/100x100/fee2e2/ef4444?text=批发" alt="批发贸易" class="mx-auto mb-4 rounded-full">
+                    <h3 class="font-bold text-lg">批发贸易</h3>
+                    <p class="text-sm text-slate-500">档口、源头好货</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">我们的核心优势</h2>
+                 <p class="max-w-2xl mx-auto text-slate-600">选择我们，就是选择专业、专注与成功保障。</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 rounded-lg p-8 text-center">
+                    <img src="https://placehold.co/400x300/e0f2fe/0ea5e9?text=本地场景" class="rounded-lg mb-6 w-full h-48 object-cover">
+                    <h3 class="text-xl font-bold mb-3">专注本地场景</h3>
+                    <p class="text-slate-600">我们深耕本地市场，熟悉当地文化和消费习惯，打法成熟可落地，更能满足您的真实需求。</p>
+                </div>
+                <div class="bg-slate-50 rounded-lg p-8 text-center">
+                    <img src="https://placehold.co/400x300/f3e8ff/9333ea?text=专业团队" class="rounded-lg mb-6 w-full h-48 object-cover">
+                    <h3 class="text-xl font-bold mb-3">专业团队保障</h3>
+                    <p class="text-slate-600">拥有专属的脚本编导、拍摄剪辑和投流运营团队，能深度提炼老板卖点，全流程保驾护航。</p>
+                </div>
+                 <div class="bg-slate-50 rounded-lg p-8 text-center">
+                    <img src="https://placehold.co/400x300/dcfce7/22c55e?text=成功案例" class="rounded-lg mb-6 w-full h-48 object-cover">
+                    <h3 class="text-xl font-bold mb-3">成功案例众多</h3>
+                    <p class="text-slate-600">服务涵盖多行业，拥有大量可追溯的真实成功案例，为您的效果提供最坚实的保障。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-slate-800 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">准备好成为下一个同城网红老板了吗？</h2>
+                <p class="max-w-xl mx-auto text-slate-300">立即联系我们，获取免费的一对一诊断和初步方案。</p>
+            </div>
+            <div class="max-w-lg mx-auto flex flex-col md:flex-row gap-8 items-center justify-center">
+                <!-- 电话联系 -->
+                <a href="tel:13309258541" class="border border-slate-600 p-6 rounded-lg text-center hover:border-sky-500 transition w-full md:w-auto">
+                   <h3 class="text-xl font-bold">电话咨询</h3>
+                   <span class="text-white text-2xl font-bold tracking-widest mt-2 block">133-0925-8541</span>
+                </a>
+                <!-- 微信联系 -->
+                <div class="border border-slate-600 p-6 rounded-lg text-center w-full md:w-auto">
+                    <h3 class="text-xl font-bold">微信扫码</h3>
+                    <p class="text-slate-400 text-sm mt-1 mb-4">添加顾问，随时沟通</p>
+                    <div class="w-40 h-40 bg-white mx-auto flex items-center justify-center rounded-lg">
+                         <img src="https://s3.bmp.ovh/imgs/2025/09/19/155588aab4b4a3ed.png" alt="微信二维码" class="rounded-md">
+                    </div>
+                </div>
+             </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400">
+        <div class="container mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-center md:text-left mb-4 md:mb-0">
+                    <p class="text-lg font-bold">毛三 | Ai同城ip</p>
+                    <p>联系电话: 133-0925-8541</p>
+                </div>
+                <div class="text-center text-sm">
+                    <p>&copy; 2025 同城老板IP打造. 保留所有权利。</p>
+                    <p>一个为本地商家赋能的专业品牌</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                mobileMenu.classList.add('hidden'); // Close menu on click
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
